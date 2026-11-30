@@ -31,3 +31,136 @@
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.60),
         inset 0 0 18px rgba(111, 215, 255, 0.16);
 }
+
+/* ==========================================================================
+   CONSIDERAÇÕES FINAIS — registro no diário do caçador
+   ========================================================================== */
+
+.galeria .consideracoes-finais {
+    position: relative;
+    width: 100%;
+    max-width: 950px;
+    padding: 28px 32px;
+    margin: 0 auto;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 0%,
+            rgba(111, 215, 255, 0.07),
+            transparent 55%
+        ),
+        repeating-linear-gradient(
+            0deg,
+            rgba(255, 255, 255, 0.012) 0 2px,
+            transparent 2px 4px
+        ),
+        linear-gradient(
+            180deg,
+            #241a10,
+            #191006 70%,
+            #140d06
+        );
+
+    border: 1px solid #6b5435;
+    border-left: 3px solid var(--azul-anjo);
+
+    box-shadow:
+        inset 0 0 0 3px rgba(20, 13, 6, 0.75),
+        0 6px 16px rgba(0, 0, 0, 0.45);
+
+    text-align: justify;
+}
+
+/* Título da anotação */
+.galeria .consideracoes-finais h2 {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 0 auto 24px;
+    padding: 9px 18px;
+
+    font-family: var(--fonte-pixel);
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    text-align: center;
+
+    color: var(--pergaminho-claro);
+    background: linear-gradient(
+        180deg,
+        #35281a,
+        #21170c
+    );
+
+    border: 1px solid var(--ouro);
+    border-bottom: 2px solid #8a6a1e;
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.4),
+        inset 0 0 10px rgba(111, 215, 255, 0.05);
+
+    text-shadow:
+        0 0 8px rgba(111, 215, 255, 0.18);
+}
+
+/* Texto das considerações */
+.galeria .consideracoes-finais p {
+    margin-bottom: 16px;
+
+    font-family: var(--fonte-corpo);
+    font-size: 17px;
+    line-height: 1.9;
+
+    color: var(--texto);
+    text-indent: 28px;
+}
+
+/* Remove o espaço desnecessário do último parágrafo */
+.galeria .consideracoes-finais p:last-child {
+    margin-bottom: 0;
+}
+
+/* Pequeno destaque ao passar o mouse */
+.galeria .consideracoes-finais:hover {
+    border-left-color: var(--azul-anjo-claro);
+
+    box-shadow:
+        inset 0 0 0 3px rgba(20, 13, 6, 0.75),
+        0 8px 20px rgba(0, 0, 0, 0.55),
+        0 0 12px rgba(111, 215, 255, 0.08);
+
+    transition: box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+/* Responsividade para tablets */
+@media (max-width: 768px) {
+    .galeria .consideracoes-finais {
+        padding: 24px 20px;
+    }
+
+    .galeria .consideracoes-finais p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 480px) {
+    .galeria .consideracoes-finais {
+        padding: 20px 15px;
+        text-align: left;
+    }
+
+    .galeria .consideracoes-finais h2 {
+        font-size: 11px;
+        letter-spacing: 1px;
+        padding: 8px 10px;
+    }
+
+    .galeria .consideracoes-finais p {
+        font-size: 15px;
+        line-height: 1.7;
+        text-indent: 18px;
+    }
+}
